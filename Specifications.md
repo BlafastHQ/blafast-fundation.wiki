@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-The `blafast-core` module is the technical and functional foundation of the BlaFast ERP. It provides all cross-cutting, non–business-specific features on which other modules (e.g. billing, inventory) will be built. It is developed in PHP 8.4 as a module for Laravel 12.
+The `blafast-fundation` module is the technical and functional foundation of the BlaFast ERP. It provides all cross-cutting, non–business-specific features on which other modules (e.g. billing, inventory) will be built. It is developed in PHP 8.4 as a module for Laravel 12.
 
 ## 2. Technical Dependencies
 
@@ -148,7 +148,7 @@ The goal is to provide the frontend with metadata for each model so it can dynam
 
 ### 9.1. General Principle
 
-Create a centralized system where modules can register their menu entries. `blafast-core` is responsible for building and returning the final user menu based on permissions.
+Create a centralized system where modules can register their menu entries. `blafast-fundation` is responsible for building and returning the final user menu based on permissions.
 There is a global menu, and each module has its own menu and submenus.
 
 ### 9.2. `MenuRegistry` Service
@@ -214,9 +214,7 @@ Laravel’s job queue system will be used.
 
 ## 14. Module Management
 
-- **Purpose**: Allow `blafast-core` to dynamically load other Laravel modules.
-- **Mechanism**: One Service Provider per module. A `modules` table lists installed modules and their status (`enabled` / `disabled`).
-- **Interface**: The `Superadmin` can enable or disable modules for the entire instance.
+ **Purpose**: Allow `blafast-fundation` to dynamically load other Laravel modules.
 
 ## 15. Scheduled Tasks (Cron Jobs)
 
